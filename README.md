@@ -48,6 +48,10 @@ Behind the terminal is a whole system: a heartbeat scheduler, an issue board, a 
   ```
 - **iOS** — watch **[push.computer](https://push.computer)** for availability.
 
+## Reporting a cross-computer agent request
+
+For a request between two Macs, include both Push versions, the action, and the state shown on the requesting Mac. If approval was requested, say whether it appeared there. An accepted start records that the host accepted the request. Include whether a run actually appeared. Keep private instructions, credentials, pairing links, and workspace files out of public reports.
+
 ## Filing a good issue
 
 Clear issues get fixed faster. When you open one:
